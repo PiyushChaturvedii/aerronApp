@@ -14,9 +14,7 @@ const About = () => {
           <div className="space-y-6 animate-slide-in-right backdrop-blur-sm bg-transparent/10 p-8 rounded-lg">
             <h3 className="text-3xl font-semibold text-light">Our Vision</h3>
             <p className="text-light/80">
-              To bridge the gap between talent and opportunity by providing high-quality coding education. We empower students with industry-ready skills and prepare them for <span className="ram">
-              high-paying international remote jobs
-                </span>, ensuring a successful tech career from anywhere in the world.
+              To bridge the gap between learning and practical work through structured coding education. We help students build industry-relevant skills and prepare to pursue software development opportunities, including international and remote roles.
             </p>
             <div className="grid grid-cols-2 gap-6">
               <div className="backdrop-blur-sm bg-transparent/10 p-4 rounded-lg border border-primary/20 hover:bg-dark/30 text-center hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">

@@ -1,0 +1,45 @@
+# Public course and academy information is intended to be discoverable.
+User-agent: *
+Allow: /
+
+# OpenAI: search discovery and model training are separate crawlers.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic: search, user-requested retrieval, and training use separate crawlers.
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity: search crawler and user-requested retrieval.
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google Search uses Googlebot; Google-Extended covers non-Search AI use.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Google-Agent
+Allow: /
+
+User-agent: Google-GeminiNotebook
+Allow: /
+
+Sitemap: https://www.aeeron.in/sitemap.xml

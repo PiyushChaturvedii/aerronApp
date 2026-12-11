@@ -12,6 +12,7 @@ const Navbar = () => {
 
   const menuItems = [
     { label: "Home", href: "/" },
+    { label: "Course", href: "/courses/full-stack-web-development" },
     { label: "Features", href: "/#features" },
     { label: "About", href: "/#about" },
     { label: "Resources", href: "/#resources" },

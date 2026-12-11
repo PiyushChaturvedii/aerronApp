@@ -1,0 +1,35 @@
+# Aeeron Academy
+
+> A Jaipur, Rajasthan academy focused on Software Engineering Specialization in Full Stack Web Development. It offers live online classes in Hindi and English. The Basic, Pro, and Elite plans form one course pathway from web fundamentals to React and backend/full-stack topics.
+
+## Course and career guides
+
+- [Full Stack Web Development course and career guide (English)](https://www.aeeron.in/courses/full-stack-web-development): Course progression, audience, published plans and fees, class format, projects, learner support, and practical software-career steps.
+- [Full Stack Web Development course and career guide (Hindi)](https://www.aeeron.in/hi/full-stack-web-development-course): Hindi course details, plans, fees, projects, support, and career preparation.
+- [Course FAQs](https://www.aeeron.in/faq): Published details about recorded sessions, technologies, project count, certification, installments, refunds, demo classes, and placement support.
+- [Aeeron Academy home](https://www.aeeron.in/): Academy overview, features, learner resources, people, plans, and contact links.
+
+## Published course plans
+
+- Basic Plan: ₹29,999; 3 months. HTML, CSS, JavaScript, responsive sites, guided projects, completion certificate, and community doubt support.
+- Pro Plan: ₹49,999; 6 months. Basic topics plus advanced React, portfolio projects, interview guide, placement assistance, and career support.
+- Elite Plan: ₹79,999; 12 months. Basic and Pro topics plus backend, databases, Node.js, Express.js, deployment, one-to-one mentorship, internship opportunities, and placement assistance.
+
+Fees and batch availability may change; confirm current terms with the Academy. Placement support is not a job or salary guarantee.
+
+## Academy facts published on the site
+
+- Location: Jaipur, Rajasthan, India.
+- Instruction: Hindi and English; live online classes. The FAQ says sessions are recorded and mentions flexible learning and doubt support.
+- Homepage metrics: 100+ students trained; 500+ projects completed.
+- Team shown: Piyush Chaturvedi (Founder / Lead Instructor); Lakhan Singh Rathore, Dushyant Jangid, and Ankit Sharma (top performers).
+- Resources: study material, video tutorials, practice projects, coding tools, interview preparation, and community support.
+- The FAQ publishes a 7-day, 100% refund policy, EMI/monthly installments, a free demo class, 15+ real-world projects per course, and an industry-recognized digital certificate after completion. Confirm the current written terms with the Academy.
+
+## Contact and profiles
+
+- Email: hello@aeeron.in
+- Phone / WhatsApp: +91 7976-161649
+- Facebook: https://www.facebook.com/aeeronacademy
+- Instagram: https://www.instagram.com/aeeronacademy/
+- LinkedIn: https://www.linkedin.com/company/91341751/

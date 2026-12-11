@@ -9,8 +9,7 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold mb-4">Aeeron Academy</h3>
             <p className="text-gray-300">
-            Your journey to a high-paying tech career starts here.
-            Master coding with structured learning and real-world projects.
+            Build your tech skills with structured learning and real-world projects.
             </p>
           </div>
           <div>
@@ -18,7 +17,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li><a href="#home" className="hover:text-primary transition-colors">Home</a></li>
               <li><a href="#about" className="hover:text-primary transition-colors">About</a></li>
-              <li><a href="#courses" className="hover:text-primary transition-colors">Courses</a></li>
+              <li><a href="/courses/full-stack-web-development" className="hover:text-primary transition-colors">Full Stack Course</a></li>
               <li><a href="#contact" className="hover:text-primary transition-colors">Contact</a></li>
             </ul>
           </div>

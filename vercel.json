@@ -1,5 +1,13 @@
 {
-    "rewrites": [
-      { "source": "/(.*)", "destination": "/index.html" }
-    ]
-  }
+  "rewrites": [
+    {
+      "source": "/courses/full-stack-web-development",
+      "destination": "/courses/full-stack-web-development/index.html"
+    },
+    {
+      "source": "/hi/full-stack-web-development-course",
+      "destination": "/hi/full-stack-web-development-course/index.html"
+    },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

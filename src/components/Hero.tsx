@@ -6,10 +6,10 @@ const Hero = () => {
         <div className="flex flex-col md:flex-row items-center justify-around">
           <div className="md:w-2/3 mb-10 md:mb-0 animate-fade-in backdrop-blur-sm bg-transparent/10 p-8 rounded-lg">
             <h1 className="text-4xl md:text-6xl font-bold text-light mb-6 bg-transparent">
-              Why <span className="text-primary hover:scale-105 inline-block transition-transform bg-transparent">Aeeron Academy</span>?
+              Learn <span className="text-primary hover:scale-105 inline-block transition-transform bg-transparent">Full Stack Web Development</span> at Aeeron Academy
             </h1>
             <p className="text-lg text-light/80 mb-8 bg-transparent">
-            Discover why Aeeron Academy stands out among the rest. Unlike other institutions, Aeeron Academy is dedicated solely to providing excellence in one area: <b className="ram">Software Engineering Specialization In FullStack Web Development.</b> Our commitment to quality education is reflected in our approach, where students receive hands-on training through <b className="ram">Live Classes</b>, immersing themselves in practical applications and real-world scenarios. What sets us apart is our unique offering of courses taught entirely in <b className="ram">हिन्दी (Hindi) / English Language </b>, ensuring accessibility and inclusivity for learners from diverse backgrounds. At Aeeron Academy, we empower our students with the skills and knowledge they need to thrive in the ever-evolving field of technology, making us the ultimate destination for those aspiring to become FullStack web developers.
+            Aeeron Academy focuses on Software Engineering Specialization in Full Stack Web Development. Learners study through <b className="ram">live online classes</b>, guided practice, and projects, with instruction in <b className="ram">हिन्दी (Hindi) and English</b>. The published plans progress from HTML, CSS, and JavaScript foundations to React and backend development.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 bg-transparent">
               <a
@@ -17,6 +17,12 @@ const Hero = () => {
                 className="bg-transparent border border-primary text-white px-8 py-3 rounded-lg hover:bg-primary/20 hover:scale-105 transform transition-all duration-300 inline-flex items-center justify-center"
               >
                 Apply Now
+              </a>
+              <a
+                href="/courses/full-stack-web-development"
+                className="bg-transparent border border-primary/60 text-white px-8 py-3 rounded-lg hover:bg-primary/20 hover:scale-105 transform transition-all duration-300 inline-flex items-center justify-center"
+              >
+                Course details and fees
               </a>
               <a
                 href="https://wa.me/+917976161649?text=Hi,%20I'm%20interested%20in%20learning%20more%20about%20your%20courses"

@@ -1,4 +1,3 @@
-
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -6,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { SplineBackground } from "./components/SplineBackground";
 import Index from "./pages/Index";
+import Course from "./pages/Course";
 import Login from "./pages/Login";
 import Privacy from "./pages/Privacy";
 import ThankYou from "./pages/ThankYou";
@@ -25,11 +25,11 @@ const App = () => (
           <BrowserRouter>
             <Routes>
               <Route path="/" element={<Index />} />
+              <Route path="/courses/full-stack-web-development" element={<Course />} />
               <Route path="/login" element={<Login />} />
               <Route path="/privacy" element={<Privacy />} />
               <Route path="/thank-you" element={<ThankYou />} />
               <Route path="/faq" element={<FAQ />} />
-              <Route path="/privacy" element={<Privacy />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </BrowserRouter>
